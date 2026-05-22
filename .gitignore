@@ -1,0 +1,39 @@
+# Delphi compilados
+*.exe
+*.dcu
+*.dcp
+*.dcpil
+*.dpu
+*.obj
+*.map
+*.tds
+*.res
+*.rsm
+*.skincfg
+
+# Cache e configurações locais
+*.identcache
+*.local
+*.stat
+*.dproj.local
+
+# Pastas de build
+Win32/
+Win64/
+Android/
+iOSDevice/
+iOSSimulator/
+OSX32/
+Linux64/
+
+# Boss (gerenciador de pacotes)
+modules/
+
+# Backup do Delphi
+*~
+*.~*
+__history/
+__recovery/
+
+# Logs
+*.log
